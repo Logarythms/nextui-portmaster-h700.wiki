@@ -2,7 +2,7 @@ Animal Crossing isn't in the PortMaster app — you download it yourself and cop
 
 ## What you need
 
-- **The port:** the `…-armhf.zip` from the [OpenCrossing-Anbernic releases](https://github.com/GabeConway/OpenCrossing-Anbernic/releases).
+- **The port:** the `opencrossing-anbernic-v0.5.0-armhf.zip` (or newer) from the [OpenCrossing-Anbernic releases](https://github.com/GabeConway/OpenCrossing-Anbernic/releases).
 - **Your own disc image:** an `.iso` of the **USA** version of Animal Crossing (game ID `GAFE01`). Other regions won't run.
 
 ## Steps
